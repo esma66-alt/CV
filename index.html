@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -12,12 +11,12 @@
 
 <style>
 :root {
-    --cream: #faf6ef;
-    --beige: #eee2d2;
-    --brown: #76543e;
+    --cream: #F1E7DC;
+    --beige: #DDC8B3;
+    --brown: #806047;
     --dark: #493528;
-    --soft: #a88b73;
-    --white: #fffdf9;
+    --soft: #A88970;
+    --white: #F8F1E9;
 }
 
 * {
@@ -35,7 +34,7 @@ body {
 }
 
 header {
-    background: rgba(250,246,239,0.95);
+    background: rgba(241,231,220,0.97);
     padding: 20px 8%;
     display: flex;
     justify-content: space-between;
@@ -43,7 +42,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-    border-bottom: 1px solid #e9ddce;
+    border-bottom: 1px solid #D8C3AE;
 }
 
 .logo {
@@ -66,7 +65,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #b18a68;
+    color: #A47B58;
 }
 
 .hero {
@@ -76,8 +75,8 @@ nav a:hover {
     flex-direction: column;
     justify-content: center;
     background:
-      radial-gradient(circle at 90% 20%, #eee0cf 0, transparent 30%),
-      var(--cream);
+      radial-gradient(circle at 90% 20%, #D9C1AA 0, transparent 35%),
+      linear-gradient(120deg, #F1E7DC, #E8D8C8);
 }
 
 .eyebrow {
@@ -104,7 +103,7 @@ nav a:hover {
 
 .hero p {
     max-width: 550px;
-    color: #806d5c;
+    color: #806D5C;
     margin-bottom: 30px;
 }
 
@@ -143,13 +142,13 @@ section {
 }
 
 .about {
-    background: var(--white);
+    background: #E3D0BD;
 }
 
 .about-text {
     max-width: 800px;
     font-size: 16px;
-    color: #786655;
+    color: #705944;
 }
 
 .cards {
@@ -159,16 +158,16 @@ section {
 }
 
 .card {
-    background: var(--white);
+    background: #F7EFE6;
     padding: 27px;
     border-radius: 18px;
-    border: 1px solid #eee3d6;
+    border: 1px solid #DDC8B3;
     transition: .3s;
 }
 
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px #76543e12;
+    box-shadow: 0 10px 25px #76543e18;
 }
 
 .card h3 {
@@ -179,12 +178,12 @@ section {
 }
 
 .card p {
-    color: #806d5c;
+    color: #806D5C;
     font-size: 14px;
 }
 
 .skills {
-    background: var(--white);
+    background: #E3D0BD;
 }
 
 .skill-list {
@@ -194,36 +193,44 @@ section {
 }
 
 .skill {
-    background: var(--beige);
-    color: var(--brown);
+    background: #D5BCA5;
+    color: #624630;
     padding: 11px 19px;
     border-radius: 30px;
     font-size: 14px;
+    border: 1px solid #CDB39A;
+    transition: .3s;
+}
+
+.skill:hover {
+    background: #C8AA8E;
+    transform: translateY(-3px);
 }
 
 .interests .card {
-    background: #f4ece1;
+    background: #EADBCB;
 }
 
 .career {
-    background: var(--white);
+    background: #E3D0BD;
 }
 
 .career-box {
-    background: #f1e6d9;
+    background: #D7BEA7;
     padding: 35px;
     border-radius: 20px;
-    color: #76543e;
+    color: #624630;
     max-width: 850px;
+    border: 1px solid #CDB39A;
 }
 
 .contact {
     text-align: center;
-    background: #eee2d2;
+    background: #D3B89E;
 }
 
 .contact p {
-    color: #806d5c;
+    color: #705944;
     margin-bottom: 25px;
 }
 
@@ -249,12 +256,13 @@ section {
 footer {
     text-align: center;
     padding: 25px;
-    color: #9b8069;
+    color: #8A6C53;
     font-size: 13px;
+    background: #E5D3C1;
 }
 
 .decoration {
-    color: #b18a68;
+    color: #A47B58;
 }
 
 @media (max-width: 700px) {
@@ -413,6 +421,11 @@ footer {
             <h3>☕ Kahve</h3>
             <p>Kahve içmek ve küçük molaların tadını çıkarmak.</p>
         </div>
+
+        <div class="card">
+            <h3>🎬 Film İzlemek</h3>
+            <p>Farklı hikâyeler keşfetmek, yeni dünyalara yolculuk yapmak ve keyifli vakit geçirmek.</p>
+        </div>
     </div>
 </section>
 
@@ -437,8 +450,7 @@ footer {
         istersen bana e-posta gönderebilirsin.
     </p>
 
-    <a class="email"
-       href="mailto:esmanurkdr72@gmail.com">
+    <a class="email" href="mailto:esmanurkdr72@gmail.com">
        ✉ Bana Ulaşın
     </a>
 
