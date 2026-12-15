@@ -1,8 +1,10 @@
+HTML
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Esmanur Kıdır | Kişisel CV</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,12 +13,15 @@
 
 <style>
 :root {
-    --cream: #F1E7DC;
-    --beige: #DDC8B3;
-    --brown: #806047;
+    --cream: #F7F2E9;
+    --light: #FBF8F2;
+    --beige: #E9DCCB;
+    --brown: #806044;
     --dark: #493528;
-    --soft: #A88970;
-    --white: #F8F1E9;
+    --soft: #9B8065;
+    --gold: #B79555;
+    --gold-light: #D5BC8B;
+    --white: #FFFCF7;
 }
 
 * {
@@ -30,26 +35,29 @@ body {
     background: var(--cream);
     color: var(--dark);
     font-family: 'DM Sans', sans-serif;
-    line-height: 1.7;
+    line-height: 1.8;
 }
 
+/* NAVIGATION */
+
 header {
-    background: rgba(241,231,220,0.97);
-    padding: 20px 8%;
+    background: rgba(251,248,242,0.96);
+    padding: 19px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     position: sticky;
     top: 0;
     z-index: 100;
-    border-bottom: 1px solid #D8C3AE;
+    border-bottom: 1px solid var(--gold-light);
+    backdrop-filter: blur(12px);
 }
 
 .logo {
     font-family: 'Playfair Display', serif;
     font-size: 27px;
-    font-weight: bold;
     color: var(--brown);
+    font-weight: bold;
 }
 
 nav {
@@ -65,44 +73,58 @@ nav a {
 }
 
 nav a:hover {
-    color: #A47B58;
+    color: var(--gold);
 }
 
+/* HERO */
+
 .hero {
-    min-height: 570px;
+    min-height: 580px;
     padding: 110px 10%;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    position: relative;
+    overflow: hidden;
     background:
-      radial-gradient(circle at 90% 20%, #D9C1AA 0, transparent 35%),
-      linear-gradient(120deg, #F1E7DC, #E8D8C8);
+      radial-gradient(circle at 90% 20%, #E4D1B5 0, transparent 35%),
+      linear-gradient(120deg, #F7F2E9, #EDE0CE);
+}
+
+.hero::after {
+    content: "✧";
+    position: absolute;
+    right: 12%;
+    top: 23%;
+    font-size: 125px;
+    color: rgba(183,149,85,0.24);
 }
 
 .eyebrow {
-    color: var(--soft);
+    color: var(--gold);
     letter-spacing: 3px;
     font-size: 12px;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
+    font-weight: 600;
 }
 
 .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(42px, 7vw, 75px);
+    font-size: clamp(43px, 7vw, 76px);
     line-height: 1.2;
     color: var(--dark);
-    margin-bottom: 15px;
+    margin-bottom: 16px;
 }
 
 .hero h2 {
-    font-size: 19px;
+    font-size: 20px;
     color: var(--brown);
     font-weight: 500;
     margin-bottom: 20px;
 }
 
 .hero p {
-    max-width: 550px;
+    max-width: 540px;
     color: #806D5C;
     margin-bottom: 30px;
 }
@@ -111,7 +133,8 @@ nav a:hover {
     display: inline-block;
     background: var(--brown);
     color: white;
-    padding: 12px 25px;
+    padding: 12px 27px;
+    border: 1px solid var(--gold);
     border-radius: 30px;
     text-decoration: none;
     width: fit-content;
@@ -121,11 +144,14 @@ nav a:hover {
 .button:hover {
     background: var(--dark);
     transform: translateY(-3px);
+    box-shadow: 0 7px 18px #80604425;
 }
+
+/* GENERAL SECTIONS */
 
 section {
     padding: 85px 10%;
-    scroll-margin-top: 75px;
+    scroll-margin-top: 85px;
 }
 
 .section-title {
@@ -141,15 +167,47 @@ section {
     margin-bottom: 35px;
 }
 
+.section-line {
+    width: 65px;
+    height: 3px;
+    background: linear-gradient(to right, var(--gold), var(--gold-light));
+    border-radius: 5px;
+    margin-bottom: 28px;
+}
+
+/* ABOUT */
+
 .about {
-    background: #E3D0BD;
+    background: var(--beige);
 }
 
 .about-text {
-    max-width: 800px;
+    max-width: 850px;
     font-size: 16px;
     color: #705944;
+    background: rgba(255,252,247,0.58);
+    padding: 30px;
+    border-left: 3px solid var(--gold);
+    border-radius: 0 15px 15px 0;
 }
+
+/* CAREER GOALS */
+
+.career {
+    background: var(--light);
+}
+
+.career-box {
+    background: #F0E5D6;
+    padding: 32px;
+    border-radius: 16px;
+    color: #624630;
+    max-width: 900px;
+    border: 1px solid var(--gold-light);
+    border-left: 4px solid var(--gold);
+}
+
+/* EDUCATION */
 
 .cards {
     display: grid;
@@ -158,23 +216,24 @@ section {
 }
 
 .card {
-    background: #F7EFE6;
-    padding: 27px;
-    border-radius: 18px;
-    border: 1px solid #DDC8B3;
+    background: var(--white);
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #DFCCAC;
+    border-top: 3px solid var(--gold);
     transition: .3s;
 }
 
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px #76543e18;
+    box-shadow: 0 12px 25px #76543e17;
 }
 
 .card h3 {
     font-family: 'Playfair Display', serif;
     color: var(--brown);
     margin-bottom: 10px;
-    font-size: 21px;
+    font-size: 20px;
 }
 
 .card p {
@@ -182,8 +241,16 @@ section {
     font-size: 14px;
 }
 
+.education-icon {
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+/* SKILLS */
+
 .skills {
-    background: #E3D0BD;
+    background: var(--beige);
 }
 
 .skill-list {
@@ -193,40 +260,109 @@ section {
 }
 
 .skill {
-    background: #D5BCA5;
+    background: #F9F3E9;
     color: #624630;
-    padding: 11px 19px;
+    padding: 11px 20px;
     border-radius: 30px;
     font-size: 14px;
-    border: 1px solid #CDB39A;
+    border: 1px solid var(--gold-light);
     transition: .3s;
 }
 
 .skill:hover {
-    background: #C8AA8E;
+    background: var(--gold);
+    color: white;
     transform: translateY(-3px);
 }
 
-.interests .card {
-    background: #EADBCB;
+/* INTERESTS */
+
+.interests {
+    background: var(--light);
 }
 
-.career {
-    background: #E3D0BD;
-}
-
-.career-box {
-    background: #D7BEA7;
-    padding: 35px;
-    border-radius: 20px;
-    color: #624630;
+.interest-list {
     max-width: 850px;
-    border: 1px solid #CDB39A;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
 }
+
+details {
+    background: var(--white);
+    border: 1px solid #DFCCAC;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+details:hover {
+    border-color: var(--gold);
+    box-shadow: 0 5px 15px #80604412;
+}
+
+summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 19px 23px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--brown);
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary::after {
+    content: "+";
+    color: var(--gold);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 25px;
+    transition: .3s;
+}
+
+details[open] summary::after {
+    content: "−";
+}
+
+.interest-content {
+    padding: 0 25px 22px;
+    color: #806D5C;
+    border-top: 1px solid #E9DDC9;
+}
+
+.interest-content ul {
+    list-style: none;
+    padding-top: 13px;
+}
+
+.interest-content li {
+    padding: 7px 0;
+    border-bottom: 1px solid #F0E7DB;
+    font-size: 14px;
+}
+
+.interest-content li:last-child {
+    border-bottom: none;
+}
+
+.interest-content li::before {
+    content: "✧ ";
+    color: var(--gold);
+    margin-right: 7px;
+}
+
+/* CONTACT */
 
 .contact {
     text-align: center;
-    background: #D3B89E;
+    background: #E6D5BF;
+    border-top: 1px solid var(--gold-light);
 }
 
 .contact p {
@@ -242,7 +378,8 @@ section {
     display: inline-block;
     color: white;
     background: var(--brown);
-    padding: 13px 27px;
+    padding: 13px 28px;
+    border: 1px solid var(--gold);
     border-radius: 30px;
     text-decoration: none;
     transition: .3s;
@@ -253,19 +390,60 @@ section {
     transform: translateY(-3px);
 }
 
+.email-address {
+    margin-top: 17px;
+    font-size: 14px;
+    color: #806044;
+}
+
+/* FOOTER */
+
 footer {
     text-align: center;
-    padding: 25px;
+    padding: 27px;
     color: #8A6C53;
     font-size: 13px;
-    background: #E5D3C1;
+    background: var(--light);
+    border-top: 1px solid var(--gold-light);
 }
 
-.decoration {
-    color: #A47B58;
+footer span {
+    color: var(--gold);
 }
+
+/* ANIMATION */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero > * {
+    animation: appear .8s ease both;
+}
+
+.hero h1 {
+    animation-delay: .1s;
+}
+
+.hero h2 {
+    animation-delay: .2s;
+}
+
+.hero p {
+    animation-delay: .3s;
+}
+
+/* MOBILE */
 
 @media (max-width: 700px) {
+
     header {
         flex-direction: column;
         gap: 13px;
@@ -283,8 +461,14 @@ footer {
     }
 
     .hero {
-        min-height: 470px;
-        padding: 75px 7%;
+        min-height: 490px;
+        padding: 80px 7%;
+    }
+
+    .hero::after {
+        right: 5%;
+        top: 15%;
+        font-size: 75px;
     }
 
     section {
@@ -298,6 +482,21 @@ footer {
     .section-title {
         font-size: 30px;
     }
+
+    .about-text {
+        padding: 22px;
+        font-size: 14px;
+    }
+
+    .career-box {
+        padding: 23px;
+        font-size: 14px;
+    }
+
+    summary {
+        font-size: 17px;
+        padding: 17px;
+    }
 }
 </style>
 </head>
@@ -310,161 +509,192 @@ footer {
     <nav>
         <a href="#anasayfa">Ana Sayfa</a>
         <a href="#hakkimda">Hakkımda</a>
+        <a href="#hedefler">Hedeflerim</a>
         <a href="#egitim">Eğitim</a>
         <a href="#beceriler">Beceriler</a>
+        <a href="#ilgi">İlgi Alanlarım</a>
         <a href="#iletisim">İletişim</a>
     </nav>
 </header>
 
 <main>
 
+<!-- ANA SAYFA -->
+
 <section class="hero" id="anasayfa">
+
     <div class="eyebrow">✦ KİŞİSEL CV & PORTFOLYO ✦</div>
 
-    <h1>Merhaba,<br>Ben Esmanur! ♡</h1>
+    <h1>Merhaba,<br>Ben Esmanur Kıdır! ♡</h1>
 
-    <h2>Sosyal Hizmetler Öğrencisi</h2>
+    <h2>Sosyal Hizmet Öğrencisiyim</h2>
 
     <p>
-        İnsanları anlamaya, gözlemlemeye ve yeni şeyler
-        öğrenmeye meraklı biriyim. Kendimi geliştirdiğim
-        bu yolculukta yeni deneyimlere açığım.
+        İnsanları anlamaya, empati kurmaya ve onların
+        hayatlarına dokunabilmeye değer veren biriyim.
+        Kendimi geliştirmeye ve yeni deneyimler kazanmaya
+        her zaman açığım.
     </p>
 
     <a href="#hakkimda" class="button">Beni Tanıyın ☕</a>
+
 </section>
+
+
+<!-- HAKKIMDA -->
 
 <section class="about" id="hakkimda">
+
     <div class="eyebrow">01 — HAKKIMDA</div>
+
     <h2 class="section-title">Ben Kimim? ✨</h2>
 
+    <div class="section-line"></div>
+
     <p class="about-text">
-        İnsanları gözlemlemeyi, anlamayı ve farklı bakış
-        açıları geliştirmeyi seven meraklı biriyim.
-        Sosyal hizmet alanında edindiğim teorik bilgileri
-        geliştirmeyi, yeni deneyimler kazanmayı ve insan
-        odaklı çalışma alanlarında kendime katkı sağlamayı
-        hedefliyorum.
+        6 Şubat 2008'de doğdum. Küçüklüğümden beri
+        insanları anlamak, onlarla empati kurmak ve
+        problemlerini çözmeye çok ilgim vardı.
+        Buradan ilerleyerek Sosyal Hizmetler bölümüne
+        girdim. Bölümümü ve ilgimin olduğu alandan
+        ilerlemek benim için çok güzel.
     </p>
+
 </section>
 
+
+<!-- HEDEFLERİM -->
+
+<section class="career" id="hedefler">
+
+    <div class="eyebrow">02 — GELECEĞE BAKIŞ</div>
+
+    <h2 class="section-title">Hedeflerim ✨</h2>
+
+    <div class="section-line"></div>
+
+    <div class="career-box">
+        Şu anda Sosyal Hizmet 2. sınıf öğrencisiyim.
+        Bu süreçte gönüllü olarak birçok yere gitmek
+        ve CV'mi doldurmak istiyorum. Mezun olduktan
+        sonra da KPSS ile Adli Sosyal Hizmet alanına
+        girmek ve kendimi bu alanda geliştirmek istiyorum.
+    </div>
+
+</section>
+
+
+<!-- EĞİTİM -->
+
 <section id="egitim">
-    <div class="eyebrow">02 — EĞİTİM HAYATIM</div>
+
+    <div class="eyebrow">03 — EĞİTİM HAYATIM</div>
+
     <h2 class="section-title">Eğitim Yolculuğum 🎓</h2>
+
     <p class="section-subtitle">
         Öğrenmeye ve kendimi geliştirmeye devam ediyorum.
     </p>
 
+    <div class="section-line"></div>
+
     <div class="cards">
+
         <div class="card">
+            <div class="education-icon">✧</div>
             <h3>İstanbul Sabahattin Zaim Üniversitesi</h3>
-            <p>Sosyal Hizmetler</p>
+            <p>Sosyal Hizmet</p>
             <p>2. Sınıf Öğrencisi</p>
         </div>
 
         <div class="card">
+            <div class="education-icon">✧</div>
             <h3>SEB Koleji Anadolu Lisesi</h3>
             <p>Lise Eğitimi</p>
             <p>Mezun</p>
         </div>
+
     </div>
+
 </section>
 
+
+<!-- BECERİLER -->
+
 <section class="skills" id="beceriler">
-    <div class="eyebrow">03 — YETENEKLERİM</div>
+
+    <div class="eyebrow">04 — YETENEKLERİM</div>
+
     <h2 class="section-title">Becerilerim ♡</h2>
+
     <p class="section-subtitle">
         Sahip olduğum bilgi ve kişisel beceriler.
     </p>
 
+    <div class="section-line"></div>
+
     <div class="skill-list">
+
         <span class="skill">Microsoft Word</span>
         <span class="skill">Microsoft PowerPoint</span>
-        <span class="skill">Gözlem ve Analiz</span>
-        <span class="skill">Empati</span>
+        <span class="skill">İngilizce B1-B2</span>
         <span class="skill">Aktif Dinleme</span>
         <span class="skill">Problem Çözme</span>
-        <span class="skill">Detaylara Dikkat</span>
-        <span class="skill">İngilizce B1-B2</span>
+        <span class="skill">Empati</span>
+        <span class="skill">Gözlem ve Analiz</span>
+
     </div>
+
 </section>
+
+
+<!-- İLGİ ALANLARI -->
 
 <section class="interests" id="ilgi">
-    <div class="eyebrow">04 — KÜÇÜK MUTLULUKLAR</div>
+
+    <div class="eyebrow">05 — KÜÇÜK MUTLULUKLAR</div>
+
     <h2 class="section-title">İlgi Alanlarım ☕</h2>
+
     <p class="section-subtitle">
-        Bana ilham veren ve keyif aldığım şeyler.
+        Keyif aldığım ve bana ilham veren küçük şeyler.
     </p>
 
-    <div class="cards">
-        <div class="card">
-            <h3>♫ Müzik</h3>
-            <p>Müzik dinlemek ve farklı melodiler keşfetmek.</p>
-        </div>
+    <div class="section-line"></div>
 
-        <div class="card">
-            <h3>✧ Keşfetmek</h3>
-            <p>Yeni yerler görmek ve farklı deneyimler yaşamak.</p>
-        </div>
+    <div class="interest-list">
 
-        <div class="card">
-            <h3>♡ Fotoğraf Düzenleme</h3>
-            <p>Estetik fotoğraf düzenlemeleri yapmak.</p>
-        </div>
+        <details>
+            <summary>🎬 Korku Filmleri</summary>
 
-        <div class="card">
-            <h3>📖 Kitaplar</h3>
-            <p>Kişisel gelişim kitapları okumak.</p>
-        </div>
+            <div class="interest-content">
+                <ul>
+                    <li>The Conjuring Serisi</li>
+                    <li>Kuzuların Sessizliği</li>
+                    <li>Hush</li>
+                </ul>
+            </div>
+        </details>
 
-        <div class="card">
-            <h3>☕ Kahve</h3>
-            <p>Kahve içmek ve küçük molaların tadını çıkarmak.</p>
-        </div>
 
-        <div class="card">
-            <h3>🎬 Film İzlemek</h3>
-            <p>Farklı hikâyeler keşfetmek, yeni dünyalara yolculuk yapmak ve keyifli vakit geçirmek.</p>
-        </div>
-    </div>
-</section>
+        <details>
+            <summary>📺 Gerilim Dizileri</summary>
 
-<section class="career" id="hedef">
-    <div class="eyebrow">05 — GELECEĞE BAKIŞ</div>
-    <h2 class="section-title">Kariyer Hedefim ✨</h2>
+            <div class="interest-content">
+                <ul>
+                    <li>Black Mirror</li>
+                    <li>House M.D.</li>
+                    <li>The Mentalist</li>
+                </ul>
+            </div>
+        </details>
 
-    <div class="career-box">
-        Sosyal hizmet alanında edindiğim bilgi ve deneyimleri
-        aktarabileceğim, kendimi geliştirebileceğim ve
-        insanlara fayda sağlayabileceğim çalışma alanlarında
-        yer almak istiyorum.
-    </div>
-</section>
 
-<section class="contact" id="iletisim">
-    <div class="eyebrow">06 — İLETİŞİM</div>
-    <h2 class="section-title">Bir Kahve Eşliğinde Tanışalım ☕</h2>
+        <details>
+            <summary>☕ En Sevdiğim Kahveler</summary>
 
-    <p>
-        Benimle iletişime geçmek veya daha fazla bilgi almak
-        istersen bana e-posta gönderebilirsin.
-    </p>
-
-    <a class="email" href="mailto:esmanurkdr72@gmail.com">
-       ✉ Bana Ulaşın
-    </a>
-
-    <p style="margin-top:20px; font-size:14px;">
-        esmanurkdr72@gmail.com
-    </p>
-</section>
-
-</main>
-
-<footer>
-    <p>♡ Esmanur Kıdır | 2026</p>
-    <p>Sevgiyle tasarlandı ☕ ✧</p>
-</footer>
-
+            <div class="interest-content">
+                <ul>
+                    <li>C
 </body>
 </html>
