@@ -1,2 +1,2 @@
 # CV
-Yaşantım ve Yaptıklarım 
+
