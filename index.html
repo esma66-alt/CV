@@ -5,7 +5,7 @@ HTML
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Esmanur Kıdır | Kişisel CV</title>
+<title>Esmanur KİDİR | Kişisel CV</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,10 +38,10 @@ body {
     line-height: 1.8;
 }
 
-/* NAVIGATION */
+/* MENÜ */
 
 header {
-    background: rgba(251,248,242,0.96);
+    background: rgba(251,248,242,0.97);
     padding: 19px 8%;
     display: flex;
     justify-content: space-between;
@@ -49,7 +49,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-    border-bottom: 1px solid var(--gold-light);
+    border-bottom: 2px solid var(--gold-light);
     backdrop-filter: blur(12px);
 }
 
@@ -62,7 +62,7 @@ header {
 
 nav {
     display: flex;
-    gap: 23px;
+    gap: 20px;
 }
 
 nav a {
@@ -76,7 +76,7 @@ nav a:hover {
     color: var(--gold);
 }
 
-/* HERO */
+/* ANA SAYFA */
 
 .hero {
     min-height: 580px;
@@ -97,7 +97,7 @@ nav a:hover {
     right: 12%;
     top: 23%;
     font-size: 125px;
-    color: rgba(183,149,85,0.24);
+    color: rgba(183,149,85,0.30);
 }
 
 .eyebrow {
@@ -147,7 +147,7 @@ nav a:hover {
     box-shadow: 0 7px 18px #80604425;
 }
 
-/* GENERAL SECTIONS */
+/* GENEL BÖLÜMLER */
 
 section {
     padding: 85px 10%;
@@ -168,14 +168,14 @@ section {
 }
 
 .section-line {
-    width: 65px;
+    width: 75px;
     height: 3px;
     background: linear-gradient(to right, var(--gold), var(--gold-light));
     border-radius: 5px;
     margin-bottom: 28px;
 }
 
-/* ABOUT */
+/* HAKKIMDA */
 
 .about {
     background: var(--beige);
@@ -185,13 +185,13 @@ section {
     max-width: 850px;
     font-size: 16px;
     color: #705944;
-    background: rgba(255,252,247,0.58);
+    background: rgba(255,252,247,0.65);
     padding: 30px;
-    border-left: 3px solid var(--gold);
+    border-left: 4px solid var(--gold);
     border-radius: 0 15px 15px 0;
 }
 
-/* CAREER GOALS */
+/* HEDEFLER */
 
 .career {
     background: var(--light);
@@ -207,7 +207,7 @@ section {
     border-left: 4px solid var(--gold);
 }
 
-/* EDUCATION */
+/* EĞİTİM */
 
 .cards {
     display: grid;
@@ -247,7 +247,7 @@ section {
     margin-bottom: 10px;
 }
 
-/* SKILLS */
+/* BECERİLER */
 
 .skills {
     background: var(--beige);
@@ -275,7 +275,7 @@ section {
     transform: translateY(-3px);
 }
 
-/* INTERESTS */
+/* İLGİ ALANLARI */
 
 .interests {
     background: var(--light);
@@ -290,7 +290,8 @@ section {
 
 details {
     background: var(--white);
-    border: 1px solid #DFCCAC;
+    border: 1px solid #D8BD8D;
+    border-left: 3px solid var(--gold);
     border-radius: 14px;
     overflow: hidden;
     transition: .3s;
@@ -298,7 +299,7 @@ details {
 
 details:hover {
     border-color: var(--gold);
-    box-shadow: 0 5px 15px #80604412;
+    box-shadow: 0 5px 15px #80604418;
 }
 
 summary {
@@ -357,12 +358,12 @@ details[open] summary::after {
     margin-right: 7px;
 }
 
-/* CONTACT */
+/* İLETİŞİM */
 
 .contact {
     text-align: center;
     background: #E6D5BF;
-    border-top: 1px solid var(--gold-light);
+    border-top: 2px solid var(--gold-light);
 }
 
 .contact p {
@@ -378,7 +379,7 @@ details[open] summary::after {
     display: inline-block;
     color: white;
     background: var(--brown);
-    padding: 13px 28px;
+    padding: 14px 30px;
     border: 1px solid var(--gold);
     border-radius: 30px;
     text-decoration: none;
@@ -396,7 +397,7 @@ details[open] summary::after {
     color: #806044;
 }
 
-/* FOOTER */
+/* ALT BÖLÜM */
 
 footer {
     text-align: center;
@@ -411,7 +412,7 @@ footer span {
     color: var(--gold);
 }
 
-/* ANIMATION */
+/* ANİMASYON */
 
 @keyframes appear {
     from {
@@ -440,7 +441,7 @@ footer span {
     animation-delay: .3s;
 }
 
-/* MOBILE */
+/* TELEFON UYUMLULUĞU */
 
 @media (max-width: 700px) {
 
@@ -519,13 +520,11 @@ footer span {
 
 <main>
 
-<!-- ANA SAYFA -->
-
 <section class="hero" id="anasayfa">
 
     <div class="eyebrow">✦ KİŞİSEL CV & PORTFOLYO ✦</div>
 
-    <h1>Merhaba,<br>Ben Esmanur Kıdır! ♡</h1>
+    <h1>Merhaba,<br>Ben Esmanur KİDİR! ♡</h1>
 
     <h2>Sosyal Hizmet Öğrencisiyim</h2>
 
@@ -540,8 +539,6 @@ footer span {
 
 </section>
 
-
-<!-- HAKKIMDA -->
 
 <section class="about" id="hakkimda">
 
@@ -563,8 +560,6 @@ footer span {
 </section>
 
 
-<!-- HEDEFLERİM -->
-
 <section class="career" id="hedefler">
 
     <div class="eyebrow">02 — GELECEĞE BAKIŞ</div>
@@ -583,8 +578,6 @@ footer span {
 
 </section>
 
-
-<!-- EĞİTİM -->
 
 <section id="egitim">
 
@@ -619,8 +612,6 @@ footer span {
 </section>
 
 
-<!-- BECERİLER -->
-
 <section class="skills" id="beceriler">
 
     <div class="eyebrow">04 — YETENEKLERİM</div>
@@ -648,8 +639,6 @@ footer span {
 </section>
 
 
-<!-- İLGİ ALANLARI -->
-
 <section class="interests" id="ilgi">
 
     <div class="eyebrow">05 — KÜÇÜK MUTLULUKLAR</div>
@@ -666,7 +655,6 @@ footer span {
 
         <details>
             <summary>🎬 Korku Filmleri</summary>
-
             <div class="interest-content">
                 <ul>
                     <li>The Conjuring Serisi</li>
@@ -676,10 +664,8 @@ footer span {
             </div>
         </details>
 
-
         <details>
             <summary>📺 Gerilim Dizileri</summary>
-
             <div class="interest-content">
                 <ul>
                     <li>Black Mirror</li>
@@ -689,12 +675,62 @@ footer span {
             </div>
         </details>
 
-
         <details>
             <summary>☕ En Sevdiğim Kahveler</summary>
-
             <div class="interest-content">
                 <ul>
-                    <li>C
+                    <li>Cortado</li>
+                    <li>Americano</li>
+                </ul>
+            </div>
+        </details>
+
+        <details>
+            <summary>📖 Sevdiğim Kitaplar</summary>
+            <div class="interest-content">
+                <ul>
+                    <li>Dr. Jekyll ve Bay Hyde'ın Tuhaf Hikâyesi</li>
+                    <li>İvan İlyiç'in Ölümü</li>
+                    <li>Arayışlar</li>
+                </ul>
+            </div>
+        </details>
+
+    </div>
+
+</section>
+
+
+<section class="contact" id="iletisim">
+
+    <div class="eyebrow">06 — İLETİŞİM</div>
+
+    <h2 class="section-title">Bana Ulaşın ♡</h2>
+
+    <div class="section-line" style="margin: 0 auto 28px;"></div>
+
+    <p>
+        Benimle iletişime geçmek veya daha fazla bilgi almak
+        istersen bir e-posta gönderebilirsin.
+    </p>
+
+    <a class="email" href="mailto:esmanurkdr72@gmail.com">
+        ✉ Bana E-posta Gönder
+    </a>
+
+    <div class="email-address">
+        esmanurkdr72@gmail.com
+    </div>
+
+</section>
+
+</main>
+
+
+<footer>
+    <p>♡ Esmanur KİDİR | 2026</p>
+    <p>Sevgiyle tasarlandı <span>☕ ✧</span></p>
+</footer>
+
 </body>
 </html>
